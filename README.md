@@ -17,4 +17,4 @@ Each release has its own application build and version notes.
 Yohaku is closed-source software. This repository is mainly for distribution of official application releases reasons.
 
 ### **Changelog**
-In this [website](https://projyohaku.super.site), you can explore the history and release notes of every version of Yohaku in a simple website.
+In this [website](https://projectyohaku.super.site), you can explore the history and release notes of every version of Yohaku in a simple website.
