@@ -16,7 +16,7 @@ To install and run Yohaku, you'll need macOS 26.0 or later.
 Apple silicon and intel are both supported.
 
 ### **About**
-Yohaku is closed-source software. This repository is maintained exclusively for the distribution of official application builds and their release history.
+Yohaku is closed-source software. This repository is maintained exclusively for the distribution of official application builds and their release history. The applications are currently **not** notarized by Apple.
 
 ### **Changelog**
 In this [website](https://projectyohaku.super.site), you can explore the history and release notes of every version of Yohaku in a simple website.
