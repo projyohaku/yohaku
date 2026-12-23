@@ -11,6 +11,10 @@ Each release has its own application build and version notes.
 4. Open Yohaku, Gatekeeper may block the application running due to it not being notarized by Apple.
 5. To bypass the Gatekeeper, open `System Settings › Privacy & Security` and scroll down till the Security section, and press `Open Anyway`.
 
+### **System requirements**
+To install and run Yohaku, you'll need macOS 26.0 or later.
+Apple silicon and intel are both supported.
+
 ### **About**
 Yohaku is closed-source software. This repository is maintained exclusively for the distribution of official application builds and their release history.
 
