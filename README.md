@@ -1,7 +1,7 @@
 Yohaku is an adaptive, interactive notepad for quick notes, writing, lists, and more. Independently developed and exclusively available on macOS.
 
 ### **Downloads**
-The latest version of Yohaku is available through the Releases page.
+The latest version of Yohaku is available through the [Releases](https://github.com/projyohaku/yohaku/releases) page.
 Each release has its own application build and version notes.
 
 ### **Installation**
@@ -15,8 +15,11 @@ Each release has its own application build and version notes.
 To install and run Yohaku, you'll need macOS 26.0 or later.
 Apple silicon and intel are both supported.
 
+### **Updates**
+Yohaku currently does **not** have an automatic update system. To upgrade to the latest version, go to the [Releases](https://github.com/projyohaku/yohaku/releases) page, and download the latest build.
+
 ### **About**
-Yohaku is closed-source software. This repository is maintained exclusively for the distribution of official application builds and their release history. The applications are currently **not** notarized by Apple.
+Yohaku is closed-source software. This repository is maintained exclusively for the distribution of official application builds and their release history. Yohaku is currently **not** notarized by Apple.
 
 ### **Changelog**
 In this [website](https://projectyohaku.super.site), you can explore the history and release notes of every version of Yohaku in a simple website.
