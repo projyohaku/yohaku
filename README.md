@@ -18,6 +18,8 @@ Apple silicon and intel are both supported.
 ### **Updates**
 Yohaku currently does **not** have an automatic update system. To upgrade to the latest version, go to the [Releases](https://github.com/projyohaku/yohaku/releases) page, and download the latest build.
 
+Before installing an update, quit Yohaku and replace the existing application in your Applications folder with the newly downloaded version.
+
 ### **About**
 Yohaku is closed-source software. This repository is maintained exclusively for the distribution of official application builds and their release history. Yohaku is currently **not** notarized by Apple.
 
